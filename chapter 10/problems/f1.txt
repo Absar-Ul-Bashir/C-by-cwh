@@ -1,0 +1,1 @@
+A program to write content of a file twice in another file.
